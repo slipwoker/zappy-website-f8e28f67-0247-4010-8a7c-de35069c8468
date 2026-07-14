@@ -1,0 +1,122 @@
+# אפלו — Generative Engine Optimization Map
+
+> Aplo is an online education brand offering a web design and development course. The platform focuses on teaching users how to build websites through a structured online course format. The brand appears to be in the e-learning space targeting aspiring web creators.
+
+---
+
+## Pages
+
+### בית
+https://-f8e28f67.zappy5.app
+גלו את אפלו – קורס בניית אתרים אונליין שהופך מתחילים למקצוענים. תלמדו לבנות אתר מאפס בצורה מובנית, פרקטית וממוקדת תוצאות. הצעד הראשון לעתיד דיגיטלי מתחיל כאן.
+
+### מסלול קורס
+https://-f8e28f67.zappy5.app/course-path
+היכנסו למסלול קורס בניית האתרים של אפלו וגלו תוכנית לימודים מקיפה שמלווה אתכם צעד אחר צעד. משיעורי יסוד ועד לפרויקטים מעשיים – ככה בונים עתיד בהייטק.
+
+### סיפורי סטודנטים
+https://-f8e28f67.zappy5.app/student-stories
+תכירו את הבוגרים של אפלו שכבר בנו את האתר הראשון שלהם. סיפורי סטודנטים אמיתיים, הצלחות מרגשות ותוצאות בשטח שיתנו לכם את הדחיפה להתחיל עוד היום.
+
+### שאלות נפוצות
+https://-f8e28f67.zappy5.app/faq
+יש לכם שאלות? אנחנו עונים על הכול. בשאלות הנפוצות של אפלו תמצאו תשובות ברורות על קורס בניית האתרים, שיטות הלמידה, והדרך שלכם להפוך לבוני אתרים מקצועיים.
+
+### צור קשר
+https://-f8e28f67.zappy5.app/contact
+מוכנים לצאת לדרך? צרו קשר עם צוות אפלו עוד היום וקבלו מענה אישי על קורס בניית האתרים שלנו. אנחנו כאן כדי להפוך את החלום הדיגיטלי שלכם למציאות שלוחצת על Enter.
+
+### Cart
+https://-f8e28f67.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://-f8e28f67.zappy5.app/checkout
+תשלום
+
+### Login
+https://-f8e28f67.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://-f8e28f67.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://-f8e28f67.zappy5.app/order-success
+תודה שנרשמת לקורס
+
+### תודה רבה - ההודעה התקבלה | אפלו
+https://-f8e28f67.zappy5.app/thank-you
+תודה שפניתם לאפלו! פנייתכם התקבלה בהצלחה ואנו נחזור אליכם בהקדם האפשרי עם כל המידע על קורס בניית אתרים אונליין.
+
+### Courses
+https://-f8e28f67.zappy5.app/courses
+Browse all available courses.
+
+### Course Category
+https://-f8e28f67.zappy5.app/category/:slug
+Browse courses in this category.
+
+### Course Detail
+https://-f8e28f67.zappy5.app/courses/:slug
+Course details and curriculum.
+
+### Lesson
+https://-f8e28f67.zappy5.app/lesson/:lessonId
+Lesson player.
+
+### My Learning
+https://-f8e28f67.zappy5.app/my-learning
+Your enrolled courses and progress.
+
+### Certificate
+https://-f8e28f67.zappy5.app/certificate/:code
+Verify a course completion certificate.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-f8e28f67.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-f8e28f67.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-f8e28f67.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About אפלו
+Aplo is an online education brand offering a web design and development course. The platform focuses on teaching users how to build websites through a structured online course format. The brand appears to be in the e-learning space targeting aspiring web creators.
+
+## Target Audience
+- יזמים צעירים
+- משני קריירה
+- מפתחים פרילנסרים
+- מעצבים גרפיים
+- בעלי עסקים קטנים
+
+## Industry
+Online Education / Web Development
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-f8e28f67.zappy5.app/sitemap.xml
+- Robots: https://-f8e28f67.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-f8e28f67.zappy5.app/llms-full.txt
+- Products (JSON): https://-f8e28f67.zappy5.app/products.json
+- Products (Google Merchant RSS): https://-f8e28f67.zappy5.app/product-feed.xml
