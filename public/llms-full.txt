@@ -2,13 +2,13 @@
 
 Aplo is an online education brand offering a web design and development course. The platform focuses on teaching users how to build websites through a structured online course format. The brand appears to be in the e-learning space targeting aspiring web creators.
 
-Source: https://-f8e28f67.zappy5.app
+Source: https://example.com
 
 ---
 
 ## הדרך שלך לבניית אתרים מתחילה פה — אפלו
 
-URL: https://-f8e28f67.zappy5.app
+URL: https://example.com
 Description: גלו את אפלו – קורס בניית אתרים אונליין שהופך מתחילים למקצוענים. תלמדו לבנות אתר מאפס בצורה מובנית, פרקטית וממוקדת תוצאות. הצעד הראשון לעתיד דיגיטלי מתחיל כאן.
 
 הדרך שלך לבניית אתרים מתחילה פה — אפלו
@@ -647,7 +647,7 @@ Description: גלו את אפלו – קורס בניית אתרים אונלי�
 
 ## מאפס למאסטר: המסלול המלא לבניית אתרים — אפלו
 
-URL: https://-f8e28f67.zappy5.app/course-path
+URL: https://example.com/course-path
 Description: היכנסו למסלול קורס בניית האתרים של אפלו וגלו תוכנית לימודים מקיפה שמלווה אתכם צעד אחר צעד. משיעורי יסוד ועד לפרויקטים מעשיים – ככה בונים עתיד בהייטק.
 
 מאפס למאסטר: המסלול המלא לבניית אתרים — אפלו
@@ -1247,7 +1247,7 @@ Description: היכנסו למסלול קורס בניית האתרים של א�
 
 ## הסיפורים שמאחורי השורות קוד — אפלו
 
-URL: https://-f8e28f67.zappy5.app/student-stories
+URL: https://example.com/student-stories
 Description: תכירו את הבוגרים של אפלו שכבר בנו את האתר הראשון שלהם. סיפורי סטודנטים אמיתיים, הצלחות מרגשות ותוצאות בשטח שיתנו לכם את הדחיפה להתחיל עוד היום.
 
 הסיפורים שמאחורי השורות קוד — אפלו
@@ -1858,7 +1858,7 @@ Front-End
 
 ## כל מה שרציתם לשאול על הקורס — אפלו
 
-URL: https://-f8e28f67.zappy5.app/faq
+URL: https://example.com/faq
 Description: יש לכם שאלות? אנחנו עונים על הכול. בשאלות הנפוצות של אפלו תמצאו תשובות ברורות על קורס בניית האתרים, שיטות הלמידה, והדרך שלכם להפוך לבוני אתרים מקצועיים.
 
 כל מה שרציתם לשאול על הקורס — אפלו
@@ -2378,7 +2378,7 @@ Description: יש לכם שאלות? אנחנו עונים על הכול. בשא
 
 ## דברו איתנו, נתחיל לבנות יחד — אפלו
 
-URL: https://-f8e28f67.zappy5.app/contact
+URL: https://example.com/contact
 Description: מוכנים לצאת לדרך? צרו קשר עם צוות אפלו עוד היום וקבלו מענה אישי על קורס בניית האתרים שלנו. אנחנו כאן כדי להפוך את החלום הדיגיטלי שלכם למציאות שלוחצת על Enter.
 
 דברו איתנו, נתחיל לבנות יחד — אפלו
@@ -2767,7 +2767,7 @@ Description: מוכנים לצאת לדרך? צרו קשר עם צוות אפל�
 
 ## עגלת קניות
 
-URL: https://-f8e28f67.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - אפלו
@@ -3017,7 +3017,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://-f8e28f67.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - אפלו
@@ -3453,7 +3453,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://-f8e28f67.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - אפלו
@@ -3710,7 +3710,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://-f8e28f67.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - אפלו
@@ -4122,7 +4122,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://-f8e28f67.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה שנרשמת לקורס
 
 ההזמנה התקבלה! - אפלו
@@ -4396,7 +4396,7 @@ Description: תודה שנרשמת לקורס
 
 ## מדיניות החזרות
 
-URL: https://-f8e28f67.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - אפלו
@@ -4699,7 +4699,7 @@ Description: מדיניות החזרת מוצרים - זכויותיכם להח�
 
 ## מדיניות פרטיות
 
-URL: https://-f8e28f67.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -4978,7 +4978,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-f8e28f67.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -5266,7 +5266,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-f8e28f67.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5573,7 +5573,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה רבה - ההודעה התקבלה | אפלו
 
-URL: https://-f8e28f67.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: תודה שפניתם לאפלו! פנייתכם התקבלה בהצלחה ואנו נחזור אליכם בהקדם האפשרי עם כל המידע על קורס בניית אתרים אונליין.
 
 תודה רבה - ההודעה התקבלה | אפלו
@@ -5811,7 +5811,7 @@ Description: תודה שפניתם לאפלו! פנייתכם התקבלה בה�
 
 ## Courses
 
-URL: https://-f8e28f67.zappy5.app/courses
+URL: https://example.com/courses
 Description: Browse all available courses.
 
 - קורסים כל הקורסים
@@ -5952,7 +5952,7 @@ Loading courses…
 
 ## Courses
 
-URL: https://-f8e28f67.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: Browse courses in this category.
 
 - קורסים כל הקורסים
@@ -6096,7 +6096,7 @@ Loading courses…
 
 ## Course
 
-URL: https://-f8e28f67.zappy5.app/courses/:slug
+URL: https://example.com/courses/:slug
 Description: Course details and curriculum.
 
 - קורסים כל הקורסים
@@ -6257,7 +6257,7 @@ Already enrolled?   Log in
 
 ## Lesson
 
-URL: https://-f8e28f67.zappy5.app/lesson/:lessonId
+URL: https://example.com/lesson/:lessonId
 Description: Lesson player.
 
 - קורסים כל הקורסים
@@ -6409,7 +6409,7 @@ Next
 
 ## My Learning
 
-URL: https://-f8e28f67.zappy5.app/my-learning
+URL: https://example.com/my-learning
 Description: Your enrolled courses and progress.
 
 - קורסים כל הקורסים
@@ -6553,7 +6553,7 @@ You haven't enrolled in any courses yet.
 
 ## Certificate Verification
 
-URL: https://-f8e28f67.zappy5.app/certificate/:code
+URL: https://example.com/certificate/:code
 Description: Verify a course completion certificate.
 
 - קורסים כל הקורסים
